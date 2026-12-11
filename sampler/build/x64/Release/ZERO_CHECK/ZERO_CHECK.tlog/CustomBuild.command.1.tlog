@@ -1,0 +1,10 @@
+^C:\USERS\ROOP1\FINAL_PROJECT\SAMPLER\BUILD\CMAKEFILES\4A0FBF10E67130E2EA52B04FA5631FF3\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/roop1/Final_Project/sampler -BC:/Users/roop1/Final_Project/sampler/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/roop1/Final_Project/sampler/build/final_sampler.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
